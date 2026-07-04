@@ -4,5 +4,8 @@
   "description": "High-performance SIMD-accelerated C++ text utilities",
   "homepage": "https://github.com/tonytranrp/simdtext",
   "license": "MIT",
-  "dependencies": ["highway"]
+  "dependencies": [
+    "highway"
+  ],
+  "builtin-baseline": "cd61e1e26a038e82d6550a3ebbe0fbbfe7da78e3"
 }
